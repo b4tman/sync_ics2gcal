@@ -19,11 +19,11 @@ classifiers = [
 
 [tool.poetry.dependencies]
 python = "^3.11"
-google-auth = "2.62.0"
-google-api-python-client = "2.201.0"
-icalendar = "7.3.0"
-pytz = "2026.5"
-PyYAML = "6.0.3"
+google-auth = "2.63.1"
+google-api-python-client = "2.202.0"
+icalendar = "7.3.2"
+pytz = "2026.6"
+PyYAML = "6.0.4"
 fire = "0.7.1"
 
 [tool.poetry.group.dev]
@@ -47,7 +47,7 @@ sphinx = ">=8.2,<10.0"
 myst-parser = ">=4,<6"
 sphinx-rtd-theme = ">=3.0.2,<4.0.0"
 sphinx-copybutton = "^0.5.2"
-sphinx-design = ">=0.6,<0.8"
+sphinx-design = ">=0.6,<0.9"
 
 [tool.poetry.scripts]
 sync-ics2gcal = "sync_ics2gcal.sync_calendar:main"
